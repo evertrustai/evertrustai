@@ -15,7 +15,7 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://evertrustai.github.io/portfolio/"><img src="assets/link-portfolio.svg" width="272" alt="Portfolio"></a><a href="https://www.linkedin.com/in/ananthanrayananr/"><img src="assets/link-linkedin.svg" width="272" alt="LinkedIn"></a><a href="https://www.instagram.com/evertrustai/"><img src="assets/link-instagram.svg" width="272" alt="Instagram"></a></p>
+<p align="center"><a href="https://evertrustai.in/"><img src="assets/link-website.svg" width="272" alt="Website"></a><a href="https://www.linkedin.com/in/ananthanrayananr/"><img src="assets/link-linkedin.svg" width="272" alt="LinkedIn"></a><a href="https://www.instagram.com/evertrustai/"><img src="assets/link-instagram.svg" width="272" alt="Instagram"></a></p>
 
 <br>
 

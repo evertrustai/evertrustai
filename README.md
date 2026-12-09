@@ -19,7 +19,7 @@
 
 <br>
 
-### Things I’ve built
+### Built between hunts
 
 <img src="assets/icons/target.svg" width="22" align="top" alt=""> **[BlindHunter](https://github.com/evertrustai/BlindHunter)** · [v0.2.0](https://github.com/evertrustai/BlindHunter/releases/tag/v0.2.0)<br>
 Privacy-first, model-agnostic AI agent for authorized security testing, from recon to a documented finding.
